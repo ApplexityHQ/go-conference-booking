@@ -1,0 +1,5 @@
+# Installation:
+    > vs code extension: go
+    > terminal: go mod init <module path>
+    > package & import 
+    > go run main.go
